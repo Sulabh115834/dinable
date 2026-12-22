@@ -1,0 +1,9 @@
+{
+  "include": ["app", "workers", "*.ts", "worker-configuration.d.ts", ".react-router/types/**/*"],
+  "compilerOptions": {
+    "target": "ES2022", "lib": ["DOM", "DOM.Iterable", "ES2022"], "module": "ES2022",
+    "moduleResolution": "bundler", "jsx": "react-jsx", "strict": true, "noEmit": true,
+    "skipLibCheck": true, "verbatimModuleSyntax": true, "types": ["vite/client"],
+    "rootDirs": [".", "./.react-router/types"]
+  }
+}
